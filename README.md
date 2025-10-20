@@ -34,31 +34,22 @@ _No raw data or full notebooks are included due to dataset unavailability and po
 
 4. **Model Architecture & Predictions:**  
 
-    # from model.summary()
+    from model.summary()
 
- Model: "sequential"
+Model: "sequential"
 _________________________________________________________________
  Layer (type)                Output Shape              Param #   
 =================================================================
  conv1d (Conv1D)             (None, 76, 32)            128       
-                                                                 
- max_pooling1d (MaxPooling1  (None, 38, 32)            0         
- D)                                                              
-                                                                 
+ max_pooling1d (MaxPooling1D)(None, 38, 32)            0         
  conv1d_1 (Conv1D)           (None, 36, 64)            6208      
-                                                                 
- max_pooling1d_1 (MaxPoolin  (None, 18, 64)            0         
- g1D)                                                            
-                                                                 
+ max_pooling1d_1 (MaxPooling1D)(None, 18, 64)          0         
  flatten (Flatten)           (None, 1152)              0         
-                                                                 
  dense (Dense)               (None, 32)                36896     
-                                                                 
  dense_1 (Dense)             (None, 4)                 132       
-                                                                 
 =================================================================
-Total params: 43364 (169.39 KB)
-Trainable params: 43364 (169.39 KB)
+Total params: 43,364 (169.39 KB)
+Trainable params: 43,364 (169.39 KB)
 Non-trainable params: 0 (0.00 Byte)
 
 
