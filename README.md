@@ -36,21 +36,21 @@ _No raw data or full notebooks are included due to dataset unavailability and po
 
     from model.summary()
 
-Model: "sequential"
----------------------------------------------------------------
- Layer (type)             Output Shape              Param #    
-===============================================================
- conv1d (Conv1D)          (None, 76, 32)             128       
- max_pooling1d            (None, 38, 32)             0         
- conv1d_1 (Conv1D)        (None, 36, 64)             6208      
- max_pooling1d_1          (None, 18, 64)             0         
- flatten (Flatten)        (None, 1152)               0         
- dense (Dense)            (None, 32)                 36896     
- dense_1 (Dense)          (None, 4)                  132       
-===============================================================
-Total params: 43,364 (169.39 KB)
-Trainable params: 43,364 (169.39 KB)
-Non-trainable params: 0 (0.00 Byte)
+    Model: "sequential"
+    ---------------------------------------------------------------
+     Layer (type)             Output Shape              Param #    
+    ===============================================================
+     conv1d (Conv1D)          (None, 76, 32)             128       
+     max_pooling1d            (None, 38, 32)             0         
+     conv1d_1 (Conv1D)        (None, 36, 64)             6208      
+     max_pooling1d_1          (None, 18, 64)             0         
+     flatten (Flatten)        (None, 1152)               0         
+     dense (Dense)            (None, 32)                 36896     
+     dense_1 (Dense)          (None, 4)                  132       
+    ===============================================================
+    Total params: 43,364 (169.39 KB)
+    Trainable params: 43,364 (169.39 KB)
+    Non-trainable params: 0 (0.00 Byte)
 
 
 ## Limitations & Data Availability
@@ -64,4 +64,5 @@ Non-trainable params: 0 (0.00 Byte)
 
 - [CICIDS2017 Dataset Info (Kaggle, as of 2024)](https://www.kaggle.com/datasets/sampadab17/cicids2017)
 - [Original (now offline) dataset: https://www.kaggle.com/datasets/cicdataset/cicids2017/data]
+
 - CNN model code is based on PyTorch, written and modified by me.
